@@ -1,6 +1,6 @@
 // Lets the wallet open without internet. Online it always fetches the
 // newest copy; offline it falls back to the last copy it saved.
-const CACHE = "coi-wallet-v1";
+const CACHE = "coi-wallet-v2";
 const SHELL = [
   "./", "./index.html", "./app.js", "./style.css",
   "./manifest.webmanifest", "./icon-192.png", "./icon-512.png",
@@ -21,6 +21,8 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  // The cancellation list is never answered from the offline copy.
+  if (new URL(event.request.url).pathname.endsWith("/revocation-list.json")) return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {
