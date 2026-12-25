@@ -1,11 +1,8 @@
 {
   "body": {
     "version": 1,
-    "createdAt": "2026-12-17T14:31:23.463Z",
-    "revoked": [
-      "0x0ec8ce9f1244e57eaad5279215040abe8747a4253ab35727ec37578d791de419",
-      "0xe425dcf1913bb49a00edddb245d9868d7b82c81c4804ba839fdc43cdc70cff7c"
-    ]
+    "createdAt": "2026-12-24T05:41:55.229Z",
+    "revoked": []
   },
-  "signature": "0x8dca93deb621e78c284c45f59b69d89dcbeaab91a2cf1b170f9cf34478a62fdb6723e1f3ff4cfef416078d14c295a055da5a47cc6adf4c44f9abac845e49b1e01c"
+  "signature": "0x26e345f7d8b9804322085b8c9585cac519e095d4d471b84b0be53af91968f43007266dd1df68d43e1d54333f2ac99fbe52a8a376a39c026b7d13e5aaf97386691b"
 }

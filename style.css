@@ -48,3 +48,6 @@ textarea { font-size: 0.9rem; }
 details { margin: 12px 0; }
 summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
 .warnbox { border: 3px solid var(--amber); }
+.photo.has-photo { border: 2px solid var(--green); padding: 0; overflow: hidden; }
+.photo.bad-photo { border-color: var(--red); color: var(--red); }
+.portrait { width: 100%; height: 100%; object-fit: cover; display: block; }
